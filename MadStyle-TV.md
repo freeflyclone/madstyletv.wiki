@@ -1,1 +1,1 @@
-[Web Page](https://madstyle.tv)
+[Web Page - madstyle.tv](https://madstyle.tv)
