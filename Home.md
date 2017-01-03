@@ -1,3 +1,1 @@
-MadStyle TV Project  
-Software Repository  
-
+Go to the project's web page [here](https://madstyle.tv)
