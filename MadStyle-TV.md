@@ -1,1 +1,1 @@
-Go to the project's web page [here](https://madstyle.tv)
+[Web Page](https://madstyle.tv)
