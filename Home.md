@@ -1,1 +1,3 @@
-This is the MadStyle TV Project.
+MadStyle TV Project  
+Software Repository  
+
