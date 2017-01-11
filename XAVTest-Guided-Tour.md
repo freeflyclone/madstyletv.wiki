@@ -1,5 +1,3 @@
-[Mad Style TV Wiki Home](https://github.com/freeflyclone/madstyletv/wiki/Home)
-
 The XAVTest example program demonstrates the use of the FFmpeg libraries to render a multimedia file in the 3D world.  It's a basic program, designed to demonstrate functionality without a lot of distraction, ie: a good starting point.
 
 ## Features
