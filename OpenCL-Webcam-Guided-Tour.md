@@ -1,0 +1,1 @@
+This example demonstrates the use of OpenCL to capture video from a system's webcam.  
