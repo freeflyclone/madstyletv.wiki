@@ -1,1 +1,1 @@
-Navigation Footer goes here.
+[Wiki Home](https://github.com/freeflyclone/madstyletv/wiki/Home)
