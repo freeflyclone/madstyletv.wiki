@@ -1,2 +1,1 @@
-[[Wiki Home|Home]]
-[MadStyle TV Website](https://madstyle.tv)
+[[Wiki Home|Home]] | [MadStyle TV Website](https://madstyle.tv)
