@@ -2,7 +2,7 @@ The XAVTest example program demonstrates the use of the FFmpeg libraries to rend
 
 ## Features
 * **Supported Formats** - Any FFmpeg supported container format will likely work, provided that the codecs of the elementary streams are supported by a site's installation of FFmpeg.
-* **Fully Multithreaded** - The typical _Producer/Consumer_ design pattern is implemented, freeing an instance of a multimedia to run completely of the main rendering thread.
+* **Fully Multithreaded** - The typical _Producer/Consumer_ design pattern is implemented, freeing an instance of a multimedia to run completely independent of the main rendering thread.
 * **Audio & Video streams** - Video is rendering is provided by OpenGL, audio rendering by OpenAL.
 
 **Todo:**
