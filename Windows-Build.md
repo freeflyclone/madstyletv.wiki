@@ -13,5 +13,7 @@ Command line version:
     git clone https://github.com/freeflyclone/madstyletv.git
 
 TortoiseGit version:
-Right click [here](https://github.com/freeflyclone/madstyletv.git) and choose your browser's equivalent of "Copy Link Location".
+* Right click [here](https://github.com/freeflyclone/madstyletv.git) and choose your browser's equivalent of "Copy Link Location".
+* Browse to the folder of your choice.
+* Right click, choose "Git Clone...". You should see:
 
