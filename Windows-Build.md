@@ -7,10 +7,11 @@
 
 ### Instructions
 #### Clone the repository
-* Right click [here](https://github.com/freeflyclone/madstyletv.git) and choose your browser's equivalent of "Copy Link Location".
-* Command line: open a Command Prompt window
+Command line version:
 
     cd 'folder-of-your-choice'
     git clone https://github.com/freeflyclone/madstyletv.git
 
-* TortoiseGit:
+TortoiseGit version:
+Right click [here](https://github.com/freeflyclone/madstyletv.git) and choose your browser's equivalent of "Copy Link Location".
+
