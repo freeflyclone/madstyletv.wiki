@@ -16,4 +16,5 @@ TortoiseGit version:
 * Right click [here](https://github.com/freeflyclone/madstyletv.git) and choose your browser's equivalent of "Copy Link Location".
 * Browse to the folder of your choice.
 * Right click, choose "Git Clone...". You should see:
+![TortoiseGit Clone Dialog](https://github.com/freeflyclone/madstyletv/blob/master/docs/tortoise-git-clone.png)
 
