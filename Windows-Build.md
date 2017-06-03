@@ -6,4 +6,8 @@
 * git tools - [command line](https://git-scm.com/download/win) and/or [TortoiseGit](https://tortoisegit.org/download/)
 
 ### Instructions
-Start by cloning the project to a folder of your choice.
+#### Clone the repository
+* Right click [here](https://github.com/freeflyclone/madstyletv.git) and choose your browser's equivalent of "Copy Link Location".
+* Command line: open a Command Prompt window
+    cd 'folder-of-your-choice'
+    git clone https://github.com/freeflyclone/madstyletv.git
