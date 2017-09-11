@@ -1,5 +1,6 @@
 ## Windows Build Instructions
 
+In the following list of prerequisites, reference is made to "the folder of your choice".  I use C:\3rdParty as the root for *my* folder of choice with each project residing therein with it's own folder.  For example: C:\3rdParty\ffmpeg.
 ### Pre-requisites
 * You'll need Visual Studio 2013.  [Community Edition](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs) will suffice.
 * 1GB of free space available
