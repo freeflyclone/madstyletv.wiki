@@ -1,7 +1,10 @@
 ## Windows Build Instructions
 
-In the following list of prerequisites, reference is made to "the folder of your choice".  I use C:\3rdParty as the root for *my* folder of choice with each project residing therein with it's own folder.  For example: C:\3rdParty\ffmpeg.
-### Pre-requisites
+In the following list of prerequisites, reference is made to "the folder of your choice".  I use C:\3rdParty as the root for *my* folder of choice, with each project residing therein with it's own folder.  For example: C:\3rdParty\ffmpeg.
+
+The #Optional# prerequisites are exactly that.  The projects that depend on them will fail to build, those that don't will succeed when building the entire solution.
+
+### Prerequisites
 * You'll need Visual Studio 2013.  [Community Edition](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs) will suffice.
 * 1GB of free space available
 * git tools - [command line](https://git-scm.com/download/win) and/or [TortoiseGit](https://tortoisegit.org/download/)
