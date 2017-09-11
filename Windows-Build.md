@@ -4,7 +4,9 @@
 * You'll need Visual Studio 2013.  [Community Edition](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs) will suffice.
 * 1GB of free space available
 * git tools - [command line](https://git-scm.com/download/win) and/or [TortoiseGit](https://tortoisegit.org/download/)
-* Zeranoe FFMpeg build - download from [here](https://ffmpeg.zeranoe.com/builds/).  You'll need the "Shared" and "Dev" zip files.  Extract those to a folder of your choice and create an environmnet variable FFMPEG_DIR that points to that folder.
+* Zeranoe FFMpeg for Windows - download from [here](https://ffmpeg.zeranoe.com/builds/).  You'll need the "Shared" and "Dev" zip files.  Extract those to a folder of your choice and create an environmnet variable FFMPEG_DIR that points to that folder.
+* OpenAL for Windows - download from [here](http://kcat.strangesoft.net/openal-binaries/openal-soft-1.18.1-bin.zip). Extract the zip file to a folder of your choice and create an environment variable OPENAL_DIR that points to that folder.
+* OpenCV for Windows - download the self-extracting zip file from [Sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.4.13/opencv-2.4.13.exe/download)
 
 ### Instructions
 #### Clone the repository
