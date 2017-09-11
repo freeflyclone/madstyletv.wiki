@@ -5,10 +5,10 @@
 * 1GB of free space available
 * git tools - [command line](https://git-scm.com/download/win) and/or [TortoiseGit](https://tortoisegit.org/download/)
 * Zeranoe FFMpeg for Windows - download from [here](https://ffmpeg.zeranoe.com/builds/).  You'll need the "Shared" and "Dev" zip files.  Extract those to a folder of your choice and create an environmnet variable FFMPEG_DIR that points to that folder.
-* OpenAL for Windows - download from [here](http://kcat.strangesoft.net/openal-binaries/openal-soft-1.18.1-bin.zip). Extract the zip file to a folder of your choice and create an environment variable OPENAL_DIR that points to that folder.
-* OpenCV for Windows - download the self-extracting zip file from [Sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.4.13/opencv-2.4.13.exe/download).  Run the self-extracting zip file (possibly as Administrator for success), specifying a folder of your choice.  Create an environment variable, OPENCV_DIR, that points to the "build" folder within the extract.  Set another environment variable, OPENCV_VERSION with the value of 2413, corresponding to version 2.4.13 of the library downloaded.
 
 ### Optional
+* OpenAL for Windows - download from [here](http://kcat.strangesoft.net/openal-binaries/openal-soft-1.18.1-bin.zip). Extract the zip file to a folder of your choice and create an environment variable OPENAL_DIR that points to that folder.
+* OpenCV for Windows - download the self-extracting zip file from [Sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.4.13/opencv-2.4.13.exe/download).  Run the self-extracting zip file (possibly as Administrator for success), specifying a folder of your choice.  Create an environment variable, OPENCV_DIR, that points to the "build" folder within the extract.  Set another environment variable, OPENCV_VERSION with the value of 2413, corresponding to version 2.4.13 of the library downloaded.
 * PhysXSDK - To build the PhysX example, you'll need to get the PhysX SDK from NVidia.  To do that, you'll need to become a registered NVidia developer.  It's free and relatively painless.
 
 ***
