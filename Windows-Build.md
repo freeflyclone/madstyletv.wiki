@@ -13,7 +13,7 @@ The **Optional** prerequisites are exactly that.  The projects that depend on th
 ### Optional
 * OpenAL for Windows - download from [here](http://kcat.strangesoft.net/openal-binaries/openal-soft-1.18.1-bin.zip). Extract the zip file to a folder of your choice and create an environment variable OPENAL_DIR that points to that folder.
 * OpenCV for Windows - download the self-extracting zip file from [Sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.4.13/opencv-2.4.13.exe/download).  Run the self-extracting zip file (possibly as Administrator for success), specifying a folder of your choice.  Create an environment variable, OPENCV_DIR, that points to the "build" folder within the extract.  Set another environment variable, OPENCV_VERSION with the value of 2413, corresponding to version 2.4.13 of the library downloaded.
-* PhysXSDK - To build the PhysX example, you'll need to get the PhysX SDK from NVidia.  To do that, you'll need to become a registered NVidia developer.  It's free and relatively painless.
+* PhysXSDK - To build the PhysX example, you'll need to get the PhysX SDK from NVidia.  To do that, you'll need to become a registered NVidia developer.  It's free and relatively painless.  See the build instructions at [[PhysX Build|PhysXSDK-Build]] for how to build it for Windows.
 
 ***
 
