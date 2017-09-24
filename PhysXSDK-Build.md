@@ -9,3 +9,8 @@
 * Set an environment variable, **PHYSX_DIR** to **PhysX-3-3\PhysXSDK** as an absolute path. In my case: *C:\Users\evan\src\PhysX-3.3\PhysXSDK*
 
 This should be the complete sequence necessary to prepare for building the PhysXTest project.
+
+Note that these instructions build the 64-bit version of PhysX SDK, thus you will need to ensure that the Solution Platform setting in VS 2013 is set to "x64".
+
+![Solution Platform x64](https://github.com/freeflyclone/madstyletv/blob/master/docs/solution-platform.png)
+
