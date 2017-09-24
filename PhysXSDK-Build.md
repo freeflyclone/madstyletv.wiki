@@ -11,7 +11,7 @@
 
 This should be the complete sequence necessary to prepare for building the PhysXTest project.
 
-Note that these instructions build the 64-bit version of PhysX SDK, thus you will need to ensure that the Solution Platform setting in VS 2013 is set to "x64" when building the MadStyleTV PhysXTest project, as well as the xclass project.
+Note that these instructions build the 64-bit version of PhysX SDK, thus you will need to ensure that the Solution Platform setting in VS 2013 is set to "x64" when building the MadStyleTV PhysXTest project, as well as the xclass project:
 
 ![Solution Platform x64](https://github.com/freeflyclone/madstyletv/blob/master/docs/solution-platform.png)
 
