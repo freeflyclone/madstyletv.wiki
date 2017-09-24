@@ -1,6 +1,7 @@
 ## Building PhysX-3.3/PhysXSDK
 
 * Clone the PhysX-3.3 repository from NVidia's github account
+* The default C runtime model for PhysX is static linking, switch it to DLL by downloading and running [this patch](https://github.com/freeflyclone/madstyletv/blob/master/patches/PhysX-MultithreadedDLL.patch) from the root of the PhysX-3.3 directory
 * Browse with file explorer into **PhysX-3.3\PhysXSDK\Source\compiler\vc12win64**
 * Double click on **PhysX.sln** - it should start VS 2013 with the solution
 * Select the configuration (Debug|Release) you desire.  (Actually, seems like they both get built)
