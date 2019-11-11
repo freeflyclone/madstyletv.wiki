@@ -8,7 +8,7 @@ The **Optional** prerequisites are exactly that.  The projects that depend on th
 * You'll need Visual Studio 2013.  [Community Edition](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs) will suffice.
 * 1GB of free space available
 * git tools - [command line](https://git-scm.com/download/win) and/or [TortoiseGit](https://tortoisegit.org/download/)
-* Zeranoe FFMpeg for Windows - download from [here](https://ffmpeg.zeranoe.com/builds/).  You'll need the "Shared" and "Dev" zip files.  Extract those to a folder of your choice and create an environmnet variable FFMPEG_DIR that points to that folder.
+* Zeranoe FFMpeg for Windows - download from [here](https://ffmpeg.zeranoe.com/builds/).  You'll need the "Shared" and "Dev" zip files.  Extract those to a folder of your choice and create an environment variable FFMPEG_DIR that points to that folder.
 
 ### Optional
 * OpenAL for Windows - download from [here](http://kcat.strangesoft.net/openal-binaries/openal-soft-1.18.1-bin.zip). Extract the zip file to a folder of your choice and create an environment variable OPENAL_DIR that points to that folder.
