@@ -9,7 +9,7 @@ The **Optional** prerequisites are exactly that.  The projects that depend on th
 * 1GB of free space available
 * git tools - [command line](https://git-scm.com/download/win) and/or [TortoiseGit](https://tortoisegit.org/download/)
 * glfw
-* Initialize git submodules (possibly) [ThirdParty/Readme.md](https://github.com/freeflyclone/madstyletv/blob/master/xclass/3rdParty/readme.txt)
+*  [Initialize git submodules](https://github.com/freeflyclone/madstyletv/blob/master/xclass/3rdParty/readme.txt) (possibly)
 * Zeranoe FFMpeg for Windows - download from [here](https://ffmpeg.zeranoe.com/builds/).  You'll need the "Shared" and "Dev" zip files.  Extract those to a folder of your choice and create an environment variable FFMPEG_DIR that points to that folder.
 
 ### Optional
