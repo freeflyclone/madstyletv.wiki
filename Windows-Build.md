@@ -8,7 +8,8 @@ The **Optional** prerequisites are exactly that.  The projects that depend on th
 * You'll need Visual Studio 2013.  [Community Edition](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs) will suffice.
 * 1GB of free space available
 * git tools - [command line](https://git-scm.com/download/win) and/or [TortoiseGit](https://tortoisegit.org/download/)
-* glfw
+* glfw - [local fork with Visual Studio 2013 project files](https://github.com/freeflyclone/glfw)
+* ImGUI - [local fork](https://github.com/freeflyclone/imgui)
 *  [Initialize git submodules](https://github.com/freeflyclone/madstyletv/blob/master/xclass/3rdParty/readme.txt) (possibly)
 * Zeranoe FFMpeg for Windows - download from [here](https://ffmpeg.zeranoe.com/builds/).  You'll need the "Shared" and "Dev" zip files.  Extract those to a folder of your choice and create an environment variable FFMPEG_DIR that points to that folder.
 
